@@ -1,0 +1,19 @@
+# ARA 2787 — Wildlife Chronicler · Bats (local-first static agent)
+node_modules/
+.npm/
+
+# Local chronicle exports and backups — never commit private journals
+*.local.json
+exports/
+backups/
+drafts/
+
+*.log
+.cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
